@@ -28,8 +28,8 @@ This function takes in one parameter, map, wherein the GetBlockSize() function r
 **What the function returns:**
 
 Moves the head of the snake one unit in the current direction of movement, cf. Direction (keyCode, key).
-
-> isOutOfBounds (map)
+___
+> IsOutOfBounds (map)
 
 **Description:**
 
@@ -38,7 +38,7 @@ This function takes in one parameter, map, wherein the width and height of the b
 **What the function returns:**
 
 Checks if the position of the head has the same x-coordinate or y-coordinate as either of the four walls.
-
+___
 > EatFood (food)
 
 **Description:**
@@ -48,7 +48,7 @@ This function takes in one parameter, food, wherein the position of the current 
 **What the function returns:**
 
 Checks if the position of the head matches with the x-coordinate and y-coordinate of the current food.
-
+___
 > IncrementTail()
 
 **Description:**
@@ -58,7 +58,7 @@ This function takes in no parameters.
 **What the function returns:**
 
 Defines variable headPosition with the current x- and y-coordinates of the head, cf. positions. Then proceeds to unshift the headPosition and check whether or not the length of the Snake object-array.
-
+___
 > IsSnakeTouchingItself()
 
 **Description:**
