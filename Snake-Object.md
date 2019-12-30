@@ -7,7 +7,7 @@ _snakeObject.js_
 
 **Description:**
 
-This function takes in two parameters. The pressed key code from event handling and a key object, both resides in `canvas.js`. The function sets the snake `direction` property as mentioned below.
+This function takes in two parameters. The pressed key code from event handling and a key object, both reside in `canvas.js`. The function sets the snake `direction` property as mentioned below.
 
 **Parameters:**
 
@@ -22,7 +22,24 @@ ___
 > DirectionChange (map)
 
 **Description:**
-**TO COME**
+
+This function takes in one parameter, map, wherein the GetBlockSize() function resides which defines the size of the units used. 
 
 **What the function returns:**
-**TO BE ADDED**
+
+Moves the head of the snake one unit in the current direction of movement, cf. Direction (keyCode, key).
+
+> isOutOfBounds (map)
+
+**Description:**
+
+This function takes in one parameter, map, wherein the width and height of the board is defined.
+
+**What the function returns:**
+
+Checks if the position of the head has the same x-coordinate or y-coordinate as either of the four walls.
+
+> EatFood (food, map)
+
+**Description:**
+
