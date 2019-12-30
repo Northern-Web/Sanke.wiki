@@ -59,4 +59,12 @@ This function takes in no parameters.
 
 Defines variable headPosition with the current x- and y-coordinates of the head, cf. positions. Then proceeds to unshift the headPosition and check whether or not the length of the Snake object-array.
 
-> Is
+> IsSnakeTouchingItself()
+
+**Description:**
+
+This function takes in no parameters.
+
+**What the function returns:**
+
+Loops through the x- and y- coordinates of every tail joint and checks if the head has the same position as any of them. 
