@@ -39,7 +39,24 @@ This function takes in one parameter, map, wherein the width and height of the b
 
 Checks if the position of the head has the same x-coordinate or y-coordinate as either of the four walls.
 
-> EatFood (food, map)
+> EatFood (food)
 
 **Description:**
 
+This function takes in one parameter, food, wherein the position of the current on-board food is stored.
+
+**What the function returns:**
+
+Checks if the position of the head matches with the x-coordinate and y-coordinate of the current food.
+
+> IncrementTail()
+
+**Description:**
+
+This function takes in no parameters.
+
+**What the function returns:**
+
+Defines variable headPosition with the current x- and y-coordinates of the head, cf. positions. Then proceeds to unshift the headPosition and check whether or not the length of the Snake object-array.
+
+> Is
