@@ -18,7 +18,7 @@ This function takes in two parameters. The pressed key code from event handling 
 
 Does not return any value. It sets the snake object property `direction` to one of the following four states:
 _LEFT_, _RIGHT_, _UP_ or _DOWN_.
-
+___
 > DirectionChange (map)
 
 **Description:**
