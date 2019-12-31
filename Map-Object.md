@@ -68,10 +68,12 @@ The value is set to a 2D context of the `Map.canvas` property.
 > `GetBlockSize()`
 
 **Description:**
-**TO BE ADDED**
+
+Function to calculate each block's size. Takes the map height and divides it by the map width.
 
 **Parameters:**
 - N/A
 
 **What the function returns:**
-**TO BE ADDED**
+
+Each block's size.
