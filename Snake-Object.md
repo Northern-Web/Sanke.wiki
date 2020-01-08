@@ -1,4 +1,3 @@
-# Snake Object
 _snakeObject.js_
 
 
