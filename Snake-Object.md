@@ -1,5 +1,21 @@
 _snakeObject.js_
 
+## Constructor
+
+> `Snake(map)`
+
+Creates a new `Snake` object.
+
+**Parameters:**
+
+> `map`
+
+The expected parameter is an instance of the [Map Object](https://github.com/Northern-Web/Sanke/wiki/Map-Object)
+
+
+## Properties
+
+_To be added._
 
 ## Object Methods
 > `getDirection(keyCode, keys)`
